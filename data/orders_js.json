@@ -1,0 +1,84 @@
+{
+  "orders": [
+    {
+      "id": "ord_0ae61cb72b9bce1d",
+      "userId": "usr_8c6d07e6e978c0df",
+      "item": "Device",
+      "price": 344.72,
+      "status": "PENDING",
+      "orderDate": "2026-01-18T21:21:30.021Z"
+    },
+    {
+      "id": "ord_39ad7fb5889129e7",
+      "userId": "usr_2f59b9385b6f4514",
+      "item": "Thingamajig",
+      "price": 752.5,
+      "status": "PENDING",
+      "orderDate": "2026-01-18T21:21:30.023Z"
+    },
+    {
+      "id": "ord_5eb0ccf61ee51a10",
+      "userId": "usr_4dccca508d36e566",
+      "item": "Gadget",
+      "price": 155.79,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.023Z"
+    },
+    {
+      "id": "ord_ae0dadd4977735fb",
+      "userId": "usr_0e6416ab29abb2f6",
+      "item": "Apparatus",
+      "price": 180.11,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.024Z"
+    },
+    {
+      "id": "ord_c46aeaccdb3fd629",
+      "userId": "usr_8c6d07e6e978c0df",
+      "item": "Device",
+      "price": 934.46,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.024Z"
+    },
+    {
+      "id": "ord_7f1031760a4a90bc",
+      "userId": "usr_e02b8c77ee891c9a",
+      "item": "Doohickey",
+      "price": 99.2,
+      "status": "PENDING",
+      "orderDate": "2026-01-18T21:21:30.025Z"
+    },
+    {
+      "id": "ord_fe31a2d23627e7fc",
+      "userId": "usr_cabe6b2b8d25f669",
+      "item": "Contraption",
+      "price": 406.42,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.025Z"
+    },
+    {
+      "id": "ord_528c662700b58f88",
+      "userId": "usr_2f59b9385b6f4514",
+      "item": "Gadget",
+      "price": 158.49,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.026Z"
+    },
+    {
+      "id": "ord_9d4f665a9f08a5a2",
+      "userId": "usr_0e6416ab29abb2f6",
+      "item": "Thingamajig",
+      "price": 844.26,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.026Z"
+    },
+    {
+      "id": "ord_b0d68db96b51d0b7",
+      "userId": "usr_4dccca508d36e566",
+      "item": "Device",
+      "price": 472.92,
+      "status": "COMPLETED",
+      "orderDate": "2026-01-18T21:21:30.027Z"
+    }
+  ]
+}

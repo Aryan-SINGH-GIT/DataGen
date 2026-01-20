@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "pst_ef8fb37bd057eb7f",
+      "userId": "usr_8c6d07e6e978c0df",
+      "title": "Device",
+      "content": "Apparatus",
+      "isPublished": true,
+      "createdAt": "2026-01-19T23:59:32.520Z"
+    },
+    {
+      "id": "pst_4fa4f2d0b2c8cdca",
+      "userId": "usr_ab7448725f54357a",
+      "title": "Device",
+      "content": "Widget",
+      "isPublished": false,
+      "createdAt": "2026-01-19T23:59:32.523Z"
+    },
+    {
+      "id": "pst_262440737bc738b2",
+      "userId": "usr_4dccca508d36e566",
+      "title": "Widget",
+      "content": "Apparatus",
+      "isPublished": true,
+      "createdAt": "2026-01-19T23:59:32.523Z"
+    },
+    {
+      "id": "pst_eacd2067d7da13df",
+      "userId": "usr_8c6d07e6e978c0df",
+      "title": "Widget",
+      "content": "Device",
+      "isPublished": true,
+      "createdAt": "2026-01-19T23:59:32.524Z"
+    },
+    {
+      "id": "pst_90a9b5d813c307c0",
+      "userId": "usr_0e6416ab29abb2f6",
+      "title": "Mechanism",
+      "content": "Apparatus",
+      "isPublished": false,
+      "createdAt": "2026-01-19T23:59:32.535Z"
+    }
+  ]
+}

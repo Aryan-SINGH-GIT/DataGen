@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "usr_0e6416ab29abb2f6",
+      "name": "Linda Moore",
+      "email": "lindamoore90@example.com",
+      "age": 37,
+      "role": "ADMIN",
+      "isActive": false,
+      "joinedAt": "2026-01-18T21:21:23.148Z"
+    },
+    {
+      "id": "usr_3ac968a15a4c219a",
+      "name": "James Taylor",
+      "email": "jamestaylor9@example.com",
+      "age": 21,
+      "role": "ADMIN",
+      "isActive": true,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_5ca993dbd1a0c8dc",
+      "name": "Mary Gonzalez",
+      "email": "marygonzalez32@example.com",
+      "age": 36,
+      "role": "ADMIN",
+      "isActive": false,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_e02b8c77ee891c9a",
+      "name": "William Jackson",
+      "email": "williamjackson40@example.com",
+      "age": 32,
+      "role": "USER",
+      "isActive": true,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_4dccca508d36e566",
+      "name": "Patricia Wilson",
+      "email": "patriciawilson56@example.com",
+      "age": 52,
+      "role": "ADMIN",
+      "isActive": true,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_8c6d07e6e978c0df",
+      "name": "William Williams",
+      "email": "williamwilliams96@example.com",
+      "age": 41,
+      "role": "USER",
+      "isActive": false,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_2f59b9385b6f4514",
+      "name": "Jennifer Taylor",
+      "email": "jennifertaylor20@example.com",
+      "age": 56,
+      "role": "USER",
+      "isActive": false,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_0d207c243e891cb3",
+      "name": "Charles Johnson",
+      "email": "charlesjohnson19@example.com",
+      "age": 53,
+      "role": "USER",
+      "isActive": false,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_cabe6b2b8d25f669",
+      "name": "Elizabeth Anderson",
+      "email": "elizabethanderson95@example.com",
+      "age": 60,
+      "role": "USER",
+      "isActive": true,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    },
+    {
+      "id": "usr_ab7448725f54357a",
+      "name": "Richard Moore",
+      "email": "richardmoore7@example.com",
+      "age": 44,
+      "role": "ADMIN",
+      "isActive": true,
+      "joinedAt": "2026-01-18T21:21:23.150Z"
+    }
+  ]
+}
